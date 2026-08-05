@@ -1,0 +1,8 @@
+flask
+numpy
+opencv-python
+tflite-runtime; platform_system != "Windows"
+tensorflow; platform_system == "Windows"
+paho-mqtt
+psutil
+requests
