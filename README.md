@@ -139,8 +139,13 @@ python mqtt_cloud_receiver.py
 ---
 
 ## 📸 Screenshots
+<img width="1919" height="1010" alt="Screenshot 2026-02-08 222113" src="https://github.com/user-attachments/assets/3fece892-70a7-4f84-91df-546af9a6c8c1" />
 
 <img width="1919" height="947" alt="Screenshot 2026-02-08 223542" src="https://github.com/user-attachments/assets/43ce3d23-f642-4f02-988b-f34db6555bc3" />
+<img width="1915" height="948" alt="Screenshot 2026-02-08 221826" src="https://github.com/user-attachments/assets/76efc45b-5629-434b-84c8-ebc9232d43a0" />
+<img width="1919" height="964" alt="Screenshot 2026-02-08 221906" src="https://github.com/user-attachments/assets/7daa664e-aaf7-4ca3-9176-5719c6361a3f" />
+<img width="1919" height="940" alt="Screenshot 2026-02-08 221958" src="https://github.com/user-attachments/assets/d211d11d-d00f-4f80-a889-6d511e0b59f7" />
+
 
 
 Example:
